@@ -4,14 +4,16 @@ Compliance Engine data for DISA STIG benchmarks.
 
 The following DISA STIG benchmarks are currently supported:
 
-* Red Hat Enterprise Linux 8 V2R4 - SCAP
-* Red Hat Enterprise Linux 8 V2R4 - Manual
-* Red Hat Enterprise Linux 9 V2R5 - SCAP
-* Red Hat Enterprise Linux 9 V2R5 - Manual
-* Oracle Linux 8 V2R5 - SCAP
-* Oracle Linux 8 V2R5 - Manual
-* Oracle Linux 9 V1R1 - SCAP
-* Oracle Linux 9 V1R3 - Manual
+* Red Hat Enterprise Linux 8 V2R9 - SCAP
+* Red Hat Enterprise Linux 8 V2R9 - Manual
+* Red Hat Enterprise Linux 9 V2R10 - SCAP
+* Red Hat Enterprise Linux 9 V2R10 - Manual
+* Red Hat Enterprise Linux 10 V1R1 - SCAP
+* Red Hat Enterprise Linux 10 V1R3 - Manual
+* Oracle Linux 8 V2R10 - SCAP
+* Oracle Linux 8 V2R10 - Manual
+* Oracle Linux 9 V1R5 - SCAP
+* Oracle Linux 9 V1R7 - Manual
 
 ## Enabling DISA STIG enforcement
 

@@ -1,6 +1,6 @@
 {
   "name": "sicura-simp_enterprise_el_disa",
-  "version": "3.3.6",
+  "version": "3.3.12",
   "author": "Sicura, Inc.",
   "summary": "Compliance profiles for DISA STIG on Enterprise Linux systems",
   "license": "AGPL-3.0-or-later",
@@ -38,7 +38,7 @@
     },
     {
       "name": "simp-auditd",
-      "version_requirement": ">= 8.8.0 < 12.0.0"
+      "version_requirement": ">= 11.4.0 < 12.0.0"
     },
     {
       "name": "simp-cron",
@@ -62,7 +62,7 @@
     },
     {
       "name": "simp-iptables",
-      "version_requirement": ">= 6.5.4 < 10.0.0"
+      "version_requirement": ">= 6.5.4 < 11.0.0"
     },
     {
       "name": "simp-issue",
@@ -94,7 +94,7 @@
     },
     {
       "name": "simp-simp",
-      "version_requirement": ">= 11.0.0 < 12.0.0"
+      "version_requirement": ">= 11.0.0 < 13.0.0"
     },
     {
       "name": "simp-simp_firewalld",
@@ -103,10 +103,6 @@
     {
       "name": "simp-simp_grub",
       "version_requirement": ">= 0.1.0 < 3.0.0"
-    },
-    {
-      "name": "simp-simp_openldap",
-      "version_requirement": ">= 6.0.0 < 7.0.0"
     },
     {
       "name": "simp-simp_options",
@@ -118,11 +114,11 @@
     },
     {
       "name": "simp-simp_snmpd",
-      "version_requirement": ">= 1.0.0 < 3.0.0"
+      "version_requirement": ">= 1.0.0 < 4.0.0"
     },
     {
       "name": "simp-ssh",
-      "version_requirement": ">= 6.13.0 < 11.0.0"
+      "version_requirement": ">= 6.13.0 < 12.0.0"
     },
     {
       "name": "simp-sssd",
