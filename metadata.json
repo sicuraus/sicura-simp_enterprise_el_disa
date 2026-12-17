@@ -1,6 +1,6 @@
 {
   "name": "sicura-simp_enterprise_el_disa",
-  "version": "3.3.12",
+  "version": "3.3.18",
   "author": "Sicura, Inc.",
   "summary": "Compliance profiles for DISA STIG on Enterprise Linux systems",
   "license": "AGPL-3.0-or-later",
@@ -46,7 +46,7 @@
     },
     {
       "name": "simp-crypto_policy",
-      "version_requirement": ">= 0.1.2 < 4.0.0"
+      "version_requirement": ">= 0.1.2 < 5.0.0"
     },
     {
       "name": "simp-dconf",
@@ -90,11 +90,11 @@
     },
     {
       "name": "simp-selinux",
-      "version_requirement": ">= 2.7.0 < 5.0.0"
+      "version_requirement": ">= 2.7.0 < 6.0.0"
     },
     {
       "name": "simp-simp",
-      "version_requirement": ">= 11.0.0 < 13.0.0"
+      "version_requirement": ">= 11.0.0 < 14.0.0"
     },
     {
       "name": "simp-simp_firewalld",
@@ -134,7 +134,7 @@
     },
     {
       "name": "simp-useradd",
-      "version_requirement": ">= 4.0.0 < 5.0.0"
+      "version_requirement": ">= 4.0.0 < 6.0.0"
     }
   ],
   "operatingsystem_support": [
